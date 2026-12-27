@@ -67,3 +67,12 @@ vcpkg_installed/
 Testing/
 .cache/
 .DS_Store
+# SQLTools temporary session files
+*.session.sql
+
+# Extensionless compiled executables
+/Date_Time_Handling/*
+!/Date_Time_Handling/*.cpp
+
+/Pseudocode_to_Code_Conversion/*
+!/Pseudocode_to_Code_Conversion/*.cpp
